@@ -1,6 +1,7 @@
 # PWA Notes Demo
 
 A full-stack Progressive Web App demonstrating all core PWA features using **React + Node.js + MongoDB**.
+Used Workbox.Workbox is a high-level open-source library created by Google that simplifies writing service workers.
 
 ---
 
